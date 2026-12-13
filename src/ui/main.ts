@@ -40,6 +40,7 @@ const showMessage = (text: string, kind: "error" | "info" = "error"): void => {
 // ---------- CP5 render ----------
 const render = (current: readonly Equipment[]): void => {
   summary.textContent = `มีอุปกรณ์ ${current.length} รายการ`;
+  list.replaceChildren(); // ล้างของเก่าก่อน
 
   // CP5: วาดรายการอุปกรณ์ใน list (ต่อยอดจาก Lab 1 CP5 ที่ใช้ for...of + createElement("li"))
   // 1. list.replaceChildren() ล้างของเก่าก่อน
